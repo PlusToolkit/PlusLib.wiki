@@ -1,1 +1,0 @@
-You can find an archive of the legacy Assembla tickets at: http://plustoolkit.github.io/legacytickets.
